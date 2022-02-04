@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1XzM7q_yPu9LRP6pWodOC5V-t_YGZN0A_a4T_bZfF_aQ/edit?usp=sharing
+[Google Doc for Concept](https://docs.google.com/document/d/1XzM7q_yPu9LRP6pWodOC5V-t_YGZN0A_a4T_bZfF_aQ/edit?usp=sharing)
