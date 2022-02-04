@@ -1,15 +1,15 @@
 Ideas
 - How do we increase ease of access to beginners
 •	Quest Givers (1)
-o	Interaction driven by
-	Proximity? 1.1
-	Direct Interaction? 1.2
-	Reacting only on turn-in? 1.3
+o	    Interaction driven by
+	        Proximity? 1.1
+	        Direct Interaction? 1.2
+	        Reacting only on turn-in? 1.3
 •	Map (2)
-o	Overlay 
-	Fixed position 2.1
-	Mini-Map 2.2
-	Full Screen 2.3
+o	     Overlay 
+	         Fixed position 2.1
+	         Mini-Map 2.2
+	         Full Screen 2.3
 •	Visual Clues (3)
 o	Concepts
 	Updated visuals 3.1
