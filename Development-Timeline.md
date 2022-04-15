@@ -15,4 +15,7 @@ While the game displays as expected for the most part, there are still several q
 5. Some text positioning isn't quite right (HP/Mana/End display in the lower left for example)
 6. Client should maintain aspect ratio--otherwise the graphics look quite wonky
 
+### Code cleanup
+A lot of the code is still a direct-port of the C code the original client ran on.  This is not necessarily a bad thing, however, the original code used a lot of tricks to either save space, or reduce CPU cycles--these practices are not needed anymore and can obfuscate the real meaning behind the code.  Variable names too are often misnamed, or have no discernible meaning to them at all.
+
 
