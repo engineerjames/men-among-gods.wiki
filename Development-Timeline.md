@@ -9,8 +9,8 @@ Currently I have some rudimentary Web APIs that are provide controlled access to
 ### Graphical improvements
 While the game displays as expected for the most part, there are still several quirks to iron out:
 1. [DONE] The tile selection that indicates where your mouse is hovering is a dark color vs. a lighter one
-2. Shadows still aren't tuned quite right--they are currently too dark relative to where they should be
-3. Percent health indicator font is too small (the '%' symbol merges somewhat with the number)
+2. [DONE] Shadows still aren't tuned quite right--they are currently too dark relative to where they should be
+3. [DONE] Percent health indicator font is too small (the '%' symbol merges somewhat with the number)
 4. [DONE] Interaction-highlights (holding shift used to cause usable items to become highlight-able) is not working at all at the moment
 5. Some text positioning isn't quite right (HP/Mana/End display in the lower left for example)
 6. Client should maintain aspect ratio--otherwise the graphics look quite wonky
